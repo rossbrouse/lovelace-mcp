@@ -86,11 +86,11 @@ chmod 755 /opt/lovelace-mcp
 
 ```bash
 cd /opt/lovelace-mcp
-git clone https://github.com/YOUR_USERNAME/lovelace-mcp.git .
+git clone https://github.com/rossbrouse/lovelace-mcp.git .
 chown -R lovelace-mcp:lovelace-mcp /opt/lovelace-mcp
 ```
 
-(Replace `YOUR_USERNAME` with the repo path. If you prefer not to use git on the server, copy `server.py`, `requirements.txt`, and `.env.example` over manually.)
+(If you prefer not to use git on the server, copy `server.py`, `requirements.txt`, and `.env.example` over manually.)
 
 #### 3. Set up the Python virtual environment
 
