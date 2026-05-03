@@ -1,0 +1,17 @@
+[Unit]
+Description=Lovelace MCP Server (Home Assistant entity discovery for Claude)
+After=network.target
+
+[Service]
+Type=simple
+User=lovelace-mcp
+Group=lovelace-mcp
+WorkingDirectory=/opt/lovelace-mcp
+EnvironmentFile=/opt/lovelace-mcp/.env
+Environment="PATH=/opt/lovelace-mcp/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/opt/lovelace-mcp/venv/bin/python /opt/lovelace-mcp/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
